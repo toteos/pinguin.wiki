@@ -1,6 +1,7 @@
 == 171229 ==
-* Added simple attributes to quanta
-* Implemented quanta sacrifice for renaming
+* Added simple attributes to quanta.
+* Implemented quanta sacrifice for renaming.
+* Made this page and linked to it.
 
 == 171227 ==
 * Set up repos.
@@ -11,6 +12,6 @@
 Thanks for joining, everyone! Here's a list of new stuff that should be coming soon:
 * Fix various bugs involving the tabs and what's displayed on your home page.
 * Give new users a few starting quanta.
-* Implement locking quanta (preventing them from being sent or spent). (''added 171227'')
-* Implement spending quanta. (''added 171229'')
+* <s>Implement locking quanta (preventing them from being sent or spent).</s> (''added 171227'')
+* <s>Implement spending quanta.</s> (''added 171229'')
 * Implement invitations.
