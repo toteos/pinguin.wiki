@@ -1,0 +1,3 @@
+== 171229 ==
+* Added simple attributes to quanta
+* Implemented quanta sacrifice for renaming
