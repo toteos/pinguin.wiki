@@ -1,3 +1,6 @@
+== 180101 ==
+* Removed search bars from pages because they were significantly slowing load times. I'll eventually introduce a much better search system.
+
 == 171229 ==
 * Added simple attributes to quanta.
 * Implemented quanta sacrifice for renaming.
