@@ -18,3 +18,27 @@ Thanks for joining, everyone! Here's a list of new stuff that should be coming s
 * <s>Implement locking quanta (preventing them from being sent or spent).</s> (''added 171227'')
 * <s>Implement spending quanta.</s> (''added 171229'')
 * Implement invitations.
+
+== [[171215]] ==
+* Added a simple citizen rank and income.
+
+== [[171214]] ==
+* Set up email sending.
+* Added <code>db.quantumName.namer</code>.
+* Added citizen links.
+
+== [[171213]] ==
+* Added the <code>pinguin.fish</code> domain name (at the request of Savvas ...)
+* Combined the display of <code>quantum.id</code> and <code>quantum.name</code> columns.
+
+== [[171212]] ==
+* Added pings tab to index page.
+* Fixed history and quanta pages (added link for quanta page).
+* Added basic ratings for quanta.
+* Made simple stylistic additions.
+
+== [[171211]] ==
+* Limit length of quanta names to 50 chars.
+* made a nicer send ping form and display it when you view a quantum you own.
+* Prototype style for ping flavor in form
+* Added dedicated quantum pages with a form to rename
