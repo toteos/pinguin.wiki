@@ -13,11 +13,11 @@
 
 ==171220==
 Thanks for joining, everyone! Here's a list of new stuff that should be coming soon:
-* Fix various bugs involving the tabs and what's displayed on your home page.
-* Give new users a few starting quanta.
+* [https://github.com/toteos/pinguin/issues/2 Fix various bugs involving the tabs and what's displayed on your home page.]
+* [https://github.com/toteos/pinguin/issues/6 Give new users a few starting quanta.]
 * <s>Implement locking quanta (preventing them from being sent or spent).</s> (''added 171227'')
 * <s>Implement spending quanta.</s> (''added 171229'')
-* Implement invitations.
+* [https://github.com/toteos/pinguin/issues/7 Implement invitations.]
 
 == 171215 ==
 * Added a simple citizen rank and income.
